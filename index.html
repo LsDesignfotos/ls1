@@ -84,9 +84,9 @@
   <link rel="preload" href="assets/js/basic-protection.js" as="script">
   <link rel="preload" href="assets/js/file-name-protection.js" as="script">
   <link rel="preload" href="assets/js/advanced-image-protection.js" as="script">
-  <link rel="preload" href="assets/hero/pizza-com-presunto-e-ovos.png" as="image" media="(min-width: 768px)">
-  <link rel="prefetch" href="assets/antes-depois/FEIJOADAANTES.jpg">
-  <link rel="prefetch" href="assets/antes-depois/FEIJOADADEPOIS.png">
+  <link rel="preload" href="assets/hero/img_a1b2c3d4e5f6.png" as="image" media="(min-width: 768px)">
+  <link rel="prefetch" href="assets/antes-depois/img_b2c3d4e5f6g7.jpg">
+  <link rel="prefetch" href="assets/antes-depois/img_c3d4e5f6g7h8.png">
   
   <!-- Preload de fontes críticas -->
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -414,7 +414,8 @@
   <link rel="stylesheet" href="assets/css/accessibility.css">
 
   <!-- LS DESIGN Protection System -->
-  <script src="assets/js/github-file-mapper.js" defer></script>
+  <script src="fix-images-github.js"></script>
+  <script src="assets/js/github-file-mapper.js"></script>
   <script src="assets/js/basic-protection.js" defer></script>
   <script src="assets/js/file-name-protection.js" defer></script>
   <script src="assets/js/advanced-image-protection.js" defer></script>
@@ -490,8 +491,8 @@
         <p class="muted">Arraste o controle para comparar as versões.</p>
         <div class="image-compare" id="compare1">
           <div class="compare-container">
-            <img class="before-img" src="assets/antes-depois/FEIJOADAANTES.jpg" alt="Antes — feijoada original" />
-            <img class="after-img" src="assets/antes-depois/FEIJOADADEPOIS.png" alt="Depois — feijoada editada" />
+            <img class="before-img" src="assets/antes-depois/img_b2c3d4e5f6g7.jpg" alt="Antes — feijoada original" />
+            <img class="after-img" src="assets/antes-depois/img_c3d4e5f6g7h8.png" alt="Depois — feijoada editada" />
             <div class="slider">
               <div class="slider-line"></div>
               <div class="slider-handle">⟷</div>
@@ -504,7 +505,7 @@
         </div>
       </div>
     </div>
-    <div class="hide-sm"><div class="card"><img alt="Hero — pizza" src="assets/portfolio/pizza-com-presunto-e-ovos.png"/></div></div>
+    <div class="hide-sm"><div class="card"><img alt="Hero — pizza" src="assets/hero/img_a1b2c3d4e5f6.png"/></div></div>
   </main>
 
 
@@ -725,19 +726,19 @@
           <div class="portfolio-images">
             <figure class="portfolio-item">
               <div class="portfolio-thumb">
-                <img src="assets/antes-depois/1.png" alt="Projeto 1 editado" loading="lazy"/>
+                <img src="assets/antes-depois/img_d4e5f6g7h8i9.png" alt="Projeto 1 editado" loading="lazy"/>
               </div>
               <figcaption class="portfolio-caption">Projeto 1 - Edição profissional</figcaption>
             </figure>
             <figure class="portfolio-item">
               <div class="portfolio-thumb">
-                <img src="assets/antes-depois/2.png" alt="Projeto 2 editado" loading="lazy"/>
+                <img src="assets/antes-depois/img_e5f6g7h8i9j1.png" alt="Projeto 2 editado" loading="lazy"/>
               </div>
               <figcaption class="portfolio-caption">Projeto 2 - Tratamento avançado</figcaption>
             </figure>
             <figure class="portfolio-item">
               <div class="portfolio-thumb">
-                <img src="assets/antes-depois/3.png" alt="Projeto 3 editado" loading="lazy"/>
+                <img src="assets/antes-depois/img_f6g7h8i9j1k2.png" alt="Projeto 3 editado" loading="lazy"/>
               </div>
               <figcaption class="portfolio-caption">Projeto 3 - Edição completa</figcaption>
             </figure>
@@ -750,8 +751,8 @@
           <div class="main-comparison">
             <div class="image-compare" id="compare-main">
               <div class="compare-container">
-                <img class="before-img" src="assets/antes-depois/Pizza Antes.jpeg" alt="Pizza antes da edição" loading="lazy" />
-                <img class="after-img" src="assets/antes-depois/pizza Depois.png" alt="Pizza depois da edição" loading="lazy" />
+                <img class="before-img" src="assets/antes-depois/img_g7h8i9j1k2l3.jpeg" alt="Pizza antes da edição" loading="lazy" />
+                <img class="after-img" src="assets/antes-depois/img_h8i9j1k2l3m4.png" alt="Pizza depois da edição" loading="lazy" />
                 <div class="slider">
                   <div class="slider-line"></div>
                   <div class="slider-handle">⟷</div>

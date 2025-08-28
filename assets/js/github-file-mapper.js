@@ -287,8 +287,16 @@
         
         addMappingStyles();
         interceptRequests();
+        
+        // Atualizar referências imediatamente e após DOM ready
         updateHtmlReferences();
-        monitorNewElements();
+        
+        // Aguardar um pouco e atualizar novamente para garantir
+        setTimeout(() => {
+            updateHtmlReferences();
+            monitorNewElements();
+        }, 100);
+        
         showDebugInfo();
         
         // Gerar relatório após carregamento
@@ -299,11 +307,14 @@
         console.log('✅ Mapeador GitHub ativo - nomes originais mantidos no site');
     }
 
-    // Executar quando DOM estiver pronto
+    // Executar imediatamente - não aguardar DOM
+    initGithubMapper();
+    
+    // Executar novamente quando DOM estiver pronto para garantir
     if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initGithubMapper);
-    } else {
-        initGithubMapper();
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(updateHtmlReferences, 50);
+        });
     }
 
     // Expor funções para debug
